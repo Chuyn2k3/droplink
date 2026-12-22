@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DropLink — Support &amp; FAQ</title>
+<style>
+  :root {
+    --bg: #f6f8f7;
+    --surface: #ffffff;
+    --ink: #0f1715;
+    --muted: #52615c;
+    --accent: #047857;
+    --border: #dce4e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b1210;
+      --surface: #121c19;
+      --ink: #f1f5f3;
+      --muted: #9eb0a9;
+      --accent: #34d399;
+      --border: #22322c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 40px 20px 64px;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: -0.02em;
+  }
+  .lang-links a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    margin-left: 12px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 24px;
+  }
+  h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.02em; }
+  h2 { margin: 22px 0 6px; font-size: 17px; color: var(--accent); }
+  p { margin: 0 0 12px; font-size: 15px; }
+  .meta { color: var(--muted); font-size: 13px; margin: 0 0 20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">DropLink Support</div>
+    <nav class="lang-links">
+      <a href="./index.html">Home</a>
+      <a href="./privacy-policy.html">Privacy</a>
+      <a href="#en">English</a>
+      <a href="#vi">Tiếng Việt</a>
+    </nav>
+  </header>
+
+  <section id="en" class="card">
+    <h1>Support &amp; Frequently Asked Questions</h1>
+    <p class="meta">DropLink v1.0.0 • Support Tracker: <a href="https://github.com/Chuyn2k3/droplink/issues">github.com/Chuyn2k3/droplink/issues</a></p>
+
+    <h2>Browser cannot open the local Wi-Fi URL</h2>
+    <p>Make sure both your phone and computer are connected to the same Wi-Fi network (avoid Guest networks with AP isolation). On iOS, ensure <strong>Settings → DropLink → Local Network</strong> is enabled.</p>
+
+    <h2>Nearby devices do not appear</h2>
+    <p>Turn on <strong>Allow Nearby Discovery</strong> on both devices and grant Bluetooth permission when prompted. If a corporate router blocks broadcast traffic, tap <strong>6-char Code / Scan QR</strong> to connect directly using the pairing link or room code.</p>
+
+    <h2>How do I transfer files across different networks?</h2>
+    <p>Open <strong>Settings → Relay Server URL</strong> and enter your HTTPS DropLink Relay Server address. All payloads are encrypted end-to-end before leaving your device.</p>
+
+    <h2>How do I present PowerPoint or PDF slides?</h2>
+    <p>Connect your desktop browser to the Wi-Fi Bridge, click <strong>+ Slides</strong> inside the <strong>Live Presenter &amp; Laser</strong> panel, choose your <code>.pptx</code>, <code>.pdf</code>, image, or video files, and control them using the <strong>Remote</strong> tab on your phone.</p>
+
+    <h2>Privacy Policy</h2>
+    <p>Read our <a href="privacy-policy.html">Privacy Policy</a> for details on on-device storage and optional relay handling.</p>
+
+    <h2>Contact &amp; Bug Reports</h2>
+    <p>Need help or want to report a bug? Open an issue on our public support tracker: <a href="https://github.com/Chuyn2k3/droplink/issues">https://github.com/Chuyn2k3/droplink/issues</a>.</p>
+  </section>
+
+  <section id="vi" class="card">
+    <h1>Hỗ trợ &amp; Câu hỏi thường gặp</h1>
+    <p class="meta">DropLink v1.0.0 • Kênh hỗ trợ: <a href="https://github.com/Chuyn2k3/droplink/issues">github.com/Chuyn2k3/droplink/issues</a></p>
+
+    <h2>Trình duyệt không mở được địa chỉ Wi-Fi nội bộ</h2>
+    <p>Hãy đảm bảo điện thoại và máy tính cùng kết nối một mạng Wi-Fi (tránh mạng Guest bị cô lập thiết bị). Trên iOS, kiểm tra đã bật <strong>Cài đặt → DropLink → Mạng cục bộ (Local Network)</strong>.</p>
+
+    <h2>Không thấy thiết bị ở mục Gần đây</h2>
+    <p>Bật công tắc <strong>Cho phép tìm thấy gần đây</strong> trên cả hai máy và cấp quyền Bluetooth khi được hỏi. Nếu mạng công ty chặn broadcast, bấm <strong>Mã 6 ký tự / Quét QR</strong> để ghép nối trực tiếp bằng liên kết hoặc mã phòng.</p>
+
+    <h2>Làm sao truyền file khi hai máy khác mạng Wi-Fi?</h2>
+    <p>Vào <strong>Cài đặt → Relay Server URL</strong> và nhập địa chỉ HTTPS của máy chủ DropLink Relay. Mọi dữ liệu đều được mã hóa đầu cuối trước khi gửi đi.</p>
+
+    <h2>Cách trình chiếu PowerPoint hoặc PDF kèm laser</h2>
+    <p>Kết nối trình duyệt máy tính vào Cầu nối Wi-Fi, bấm <strong>+ Slides</strong> tại khung <strong>Live Presenter &amp; Laser</strong> để chọn file <code>.pptx</code>, <code>.pdf</code>, ảnh hoặc video, sau đó điều khiển bằng tab <strong>Điều khiển</strong> trên điện thoại.</p>
+
+    <h2>Chính sách quyền riêng tư</h2>
+    <p>Xem chi tiết tại trang <a href="privacy-policy.html">Chính sách quyền riêng tư</a>.</p>
+
+    <h2>Liên hệ &amp; Báo lỗi</h2>
+    <p>Cần hỗ trợ hoặc báo lỗi? Vui lòng tạo yêu cầu tại kênh hỗ trợ công khai: <a href="https://github.com/Chuyn2k3/droplink/issues">https://github.com/Chuyn2k3/droplink/issues</a>.</p>
+  </section>
+</div>
+</body>
+</html>

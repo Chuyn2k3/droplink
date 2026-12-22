@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DropLink</title>
+<style>
+  :root {
+    --bg: #f6f8f7;
+    --surface: #ffffff;
+    --ink: #0f1715;
+    --muted: #52615c;
+    --accent: #047857;
+    --accent-hover: #065f46;
+    --accent-soft: rgba(16, 185, 129, 0.12);
+    --border: #dce4e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b1210;
+      --surface: #121c19;
+      --ink: #f1f5f3;
+      --muted: #9eb0a9;
+      --accent: #34d399;
+      --accent-hover: #6ee7b7;
+      --accent-soft: rgba(52, 211, 153, 0.12);
+      --border: #22322c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 40px 20px 64px;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: -0.02em;
+  }
+  .lang-links a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    margin-left: 12px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 24px;
+  }
+  h1 { margin: 0 0 8px; font-size: 30px; letter-spacing: -0.02em; }
+  p { color: var(--ink); font-size: 15px; margin: 0 0 14px; }
+  .meta { color: var(--muted); font-size: 13px; margin: 0 0 20px; }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid var(--border);
+    color: var(--ink);
+    background: transparent;
+  }
+  .btn-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    .btn-primary { color: #052e23; }
+  }
+  .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+  .btn:hover { border-color: var(--accent); }
+  code {
+    background: var(--accent-soft);
+    padding: 2px 6px;
+    border-radius: 6px;
+    font-size: 13px;
+  }
+  ul { padding-left: 20px; margin: 8px 0 0; }
+  li { font-size: 15px; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">DropLink</div>
+    <nav class="lang-links">
+      <a href="./privacy-policy.html">Privacy</a>
+      <a href="./support.html">Support</a>
+      <a href="#en">English</a>
+      <a href="#vi">Tiếng Việt</a>
+    </nav>
+  </header>
+
+  <section id="en" class="card">
+    <h1>DropLink</h1>
+    <p class="meta">Wi-Fi File Drop &amp; Slide Pad • Bundle ID: <code>vn.droplink.filebridge</code></p>
+    <p>DropLink connects your iPhone and iPad with nearby devices and desktop browsers for direct local file transfer, two-way clipboard sync, and live slide presentation control with a laser pointer.</p>
+    <ul>
+      <li>Local Wi-Fi HTTP/WebSocket bridge with QR pairing and resumable transfers</li>
+      <li>Nearby P2P discovery over local Wi-Fi and Bluetooth LE proximity radar</li>
+      <li>Optional end-to-end encrypted relay mode (X25519 + AES-256-GCM)</li>
+      <li>No accounts, no ads, and no third-party tracking SDKs</li>
+    </ul>
+    <div class="actions">
+      <a class="btn btn-primary" href="./privacy-policy.html">Privacy Policy</a>
+      <a class="btn" href="./support.html">Support &amp; FAQ</a>
+      <a class="btn" href="https://github.com/Chuyn2k3/droplink/issues">Report an Issue</a>
+    </div>
+  </section>
+
+  <section id="vi" class="card">
+    <h1>DropLink</h1>
+    <p class="meta">Gửi File Wi-Fi &amp; Remote Slide • Bundle ID: <code>vn.droplink.filebridge</code></p>
+    <p>DropLink kết nối iPhone và iPad với thiết bị ở gần hoặc trình duyệt máy tính để truyền tệp nhanh qua Wi-Fi nội bộ, đồng bộ bảng nhớ tạm 2 chiều và điều khiển trình chiếu kèm con trỏ laser.</p>
+    <ul>
+      <li>Cầu nối trình duyệt Wi-Fi nội bộ, ghép nối QR và tự nối lại khi mạng chập chờn</li>
+      <li>Tìm thiết bị gần đây qua Wi-Fi nội bộ và radar Bluetooth LE</li>
+      <li>Tùy chọn Relay khác mạng mã hóa đầu cuối (X25519 + AES-256-GCM)</li>
+      <li>Không cần tài khoản, không quảng cáo, không theo dõi người dùng</li>
+    </ul>
+    <div class="actions">
+      <a class="btn btn-primary" href="./privacy-policy.html#vi">Chính sách quyền riêng tư</a>
+      <a class="btn" href="./support.html#vi">Hỗ trợ &amp; FAQ</a>
+      <a class="btn" href="https://github.com/Chuyn2k3/droplink/issues">Báo lỗi &amp; Hỗ trợ</a>
+    </div>
+  </section>
+</div>
+</body>
+</html>
